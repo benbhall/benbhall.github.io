@@ -61,58 +61,59 @@ toc_icon: "file-alt"
 }
 </style>
 
-<span class="update-badge">📅 Snapshot: November 2026</span>
+<span class="update-badge">📅 Snapshot: December 2026</span>
 
 This page collates benchmark data from independent sources to help you compare models. **These aren't my benchmarks** - I'm just pulling highlights so you don't have to tab between sites.
 
-For the latest data, always check the original sources. Data used here: LiveBench 2.0 (release 2026-10-25), Arena Code (published October 28, 2026), ProgramBench (October 22, 2026), SWE-bench Verified (standardized runs from February 2026, plus one from September 1, 2026) and Aider (archive, last run October 3, 2025).
+For the latest data, always check the original sources. Data used here: LiveBench 2.0 (release 2026-11-06), Arena Code (published November 22, 2026), Terminal-Bench 4.0 run by Vals.ai (November 19, 2026), the Artificial Analysis Coding Agent Index (checked November 28, 2026) and ProgramBench (October 22, 2026).
+
+SWE-bench Verified and Aider Polyglot have gone from this page. SWE-bench's standardized runs stopped in February 2026 and Aider's leaderboard stopped in October 2025, so neither had a score for any current model.
 
 ---
 
 ## LiveBench 2.0
 
 <div class="source-box">
-<strong>Source:</strong> <a href="https://livebench.ai/">livebench.ai</a> (release 2026-10-25) · seven suites of long-running, practical tasks · one run per suite
+<strong>Source:</strong> <a href="https://livebench.ai/">livebench.ai</a> (release 2026-11-06) · seven suites of long-running, practical tasks · one run per suite
 </div>
 
-**What changed:** LiveBench replaced its short-question benchmark with LiveBench 2.0 in October 2026. Models now do longer pieces of work: extending applications over several rounds of changing requirements, fixing bugs taken from real merged pull requests, building decks and documents, completing tasks in a real browser, and writing research reports. Short reasoning and data-analysis questions remain as two of the seven suites. The overall score weights long agentic work ×2, coding and design ×1.5, and the rest ×1.
+**What it measures:** models do longer pieces of work: extending applications over several rounds of changing requirements, fixing bugs taken from real merged pull requests, building decks and documents, completing tasks in a real browser, and writing research reports. Short reasoning and data-analysis questions make up the other two suites. The overall score weights long agentic work ×2, coding and design ×1.5, and the rest ×1. LiveBench doesn't show an overall column for this release, so I've worked it out from the suite scores with those weights. The same sum gives exactly the figures LiveBench published in October.
 
-**Comparing with older numbers:** the scale is new. The top models score a little higher on 2.0 (Claude Opus 5.5 went from 83.2 to 85.1), but most others score much lower: Gemini 3.8 Flash dropped from 75.8 to 59.2 and Muse Spark 1.3 from 81.6 to 63.0, mainly because of the long agentic suite. Don't compare a 2.0 score with a score from the old leaderboard (final release 2026-06-25, still viewable on the LiveBench site).
+**Comparing with last month:** the November release refreshed the tasks and rescored every model, and most scores came down a point or two. Claude Fable 5.1 went from 85.7 to 84.0, mostly because its coding score dropped from 97.7 to 89.7. Compare models within one release, not across releases.
 
 | Model | Overall | Agentic | Coding | Design | Browser | Data | Research | Reasoning |
 |-------|---------|---------|--------|--------|---------|------|----------|-----------|
-| Claude Fable 5.1 | 85.7 | 77.9 | 97.7 | 83.4 | 89.8 | 80.3 | 82.0 | 91.7 |
-| GPT-6 Astra | 85.6 | 77.5 | 93.7 | 82.0 | 91.3 | 83.0 | 85.2 | 92.7 |
-| Claude Opus 5.5 | 85.1 | 72.8 | 96.3 | 86.9 | 88.4 | 80.3 | 85.0 | 92.2 |
-| GPT-6.1 Sol | 84.1 | 68.7 | 96.0 | 82.1 | 93.3 | 82.7 | 83.5 | 92.6 |
-| Claude Sonnet 5.5 | 80.0 | 63.4 | 94.7 | 85.0 | 89.3 | 59.5 | 83.6 | 91.6 |
-| Gemini 4 Argon | 79.3 | 61.2 | 89.7 | 73.7 | 82.8 | 85.2 | 83.1 | 95.1 |
-| GPT-6.1 Terra | 77.8 | 48.6 | 94.3 | 82.3 | 93.1 | 82.3 | 73.9 | 88.7 |
-| Muse Wonder 1.0 | 74.2 | 52.6 | 86.2 | 75.1 | 60.0 | 81.6 | 88.0 | 90.6 |
-| DeepSeek V4.1 Flash 1017 | 72.9 | 35.7 | 96.0 | 83.4 | 67.2 | 79.5 | 79.5 | 89.1 |
-| Kimi K3.1 Pro | 71.3 | 39.1 | 81.8 | 77.8 | 75.9 | 79.1 | 77.9 | 91.1 |
-| Grok 4.7 | 70.1 | 46.1 | 84.5 | 78.0 | 49.3 | 76.9 | 86.4 | 82.7 |
-| Claude Haiku 5.5 | 69.8 | 40.0 | 91.4 | 83.1 | 69.5 | 53.1 | 81.9 | 82.4 |
-| MiMo V2.6 Pro | 68.5 | 35.2 | 81.5 | 78.5 | 77.3 | 72.3 | 76.7 | 79.6 |
-| GPT-5.6 Terra | 67.8 | 33.1 | 86.2 | 76.0 | 70.3 | 79.3 | 60.4 | 90.6 |
-| Grok 4.6 | 67.8 | 28.0 | 89.1 | 79.8 | 49.4 | 75.3 | 84.5 | 91.2 |
-| MiniMax M3.1 Flash | 66.9 | 28.8 | 83.9 | 74.0 | 80.6 | 71.4 | 72.7 | 82.9 |
-| GPT-6 Luna | 64.6 | 30.9 | 84.5 | 82.5 | 70.3 | 73.4 | 43.5 | 81.8 |
-| Kimi K3 | 64.6 | 26.4 | 59.3 | 77.2 | 75.2 | 78.7 | 79.0 | 90.7 |
-| Mistral Large 4 1029 | 63.5 | 27.5 | 95.4 | 76.3 | 17.4 | 76.6 | 79.7 | 85.2 |
-| Muse Spark 1.3 | 63.0 | 25.5 | 90.2 | 74.8 | 30.9 | 79.6 | 68.6 | 89.7 |
-| GLM-5.3 Flash | 62.1 | 19.0 | 80.6 | 77.2 | 59.8 | 76.4 | 70.1 | 77.6 |
-| Qwen3.8 Max | 61.6 | 29.9 | 60.3 | 78.6 | 49.4 | 78.4 | 69.9 | 88.2 |
-| Gemini 3.8 Flash | 59.2 | 16.5 | 82.2 | 72.7 | 45.1 | 54.0 | 79.1 | 89.3 |
-| Step 5 (Preview) | 58.6 | 19.4 | 85.6 | 76.9 | 24.8 | 63.5 | 72.8 | 83.8 |
-| Qwen3.8 27B | 58.4 | 20.6 | 86.8 | 75.9 | 24.2 | 76.6 | 59.4 | 80.0 |
-
+| Gemini 4 Neon | 87.4 | 82.6 | 89.7 | 81.5 | 95.6 | 85.3 | 94.5 | 89.6 |
+| Claude Fable 5.2 (xhigh) | 84.9 | 82.9 | 79.2 | 85.1 | 86.9 | 81.5 | 94.5 | 88.8 |
+| GPT-6.2 Astra | 84.9 | 70.8 | 91.9 | 82.8 | 93.0 | 84.1 | 91.5 | 91.6 |
+| GPT-6 Astra | 84.2 | 74.7 | 87.5 | 80.0 | 91.3 | 83.0 | 90.6 | 92.7 |
+| Claude Fable 5.1 | 84.0 | 74.2 | 89.7 | 81.6 | 89.8 | 80.3 | 88.5 | 91.7 |
+| Claude Opus 5.5 | 83.4 | 72.8 | 87.1 | 83.3 | 88.4 | 80.3 | 88.9 | 92.2 |
+| Gemini 4 Carbon | 83.3 | 71.8 | 91.0 | 80.2 | 80.0 | 86.5 | 92.5 | 90.6 |
+| GPT-6.1 Sol | 81.2 | 64.7 | 82.1 | 79.6 | 93.3 | 82.7 | 90.0 | 92.6 |
+| GPT-6.2 Sol | 80.3 | 63.6 | 83.7 | 80.0 | 88.2 | 81.1 | 90.1 | 90.6 |
+| GPT-6.1 Terra | 78.6 | 55.3 | 89.2 | 79.7 | 93.1 | 82.3 | 79.1 | 88.7 |
+| Gemini 4 Argon | 77.7 | 58.5 | 85.7 | 69.2 | 82.8 | 85.2 | 86.8 | 95.1 |
+| Gemini 4 Hydrogen | 77.0 | 61.8 | 78.5 | 77.3 | 77.1 | 83.2 | 86.8 | 88.6 |
+| Claude Sonnet 5.5 | 76.8 | 62.5 | 77.2 | 81.3 | 89.3 | 59.5 | 88.0 | 91.6 |
+| Qwen4 Max | 73.1 | 46.6 | 69.8 | 79.1 | 80.7 | 83.4 | 84.7 | 92.2 |
+| Muse Wonder 1.0 | 70.7 | 46.2 | 74.9 | 70.9 | 60.0 | 81.6 | 93.0 | 90.6 |
+| DeepSeek V4.1 Flash 1017 | 70.3 | 38.8 | 80.4 | 79.8 | 67.2 | 79.5 | 78.6 | 89.1 |
+| Claude Haiku 5.5 | 68.9 | 47.9 | 77.6 | 79.3 | 69.5 | 53.1 | 84.3 | 82.4 |
+| Kimi K3.1 Pro | 68.7 | 38.7 | 67.8 | 73.7 | 75.9 | 79.1 | 82.1 | 91.1 |
+| Muse Spark 1.3 | 68.6 | 47.9 | 84.4 | 74.8 | 30.9 | 79.6 | 82.5 | 89.7 |
+| Grok 4.7 | 67.9 | 45.3 | 73.1 | 75.0 | 49.3 | 76.9 | 89.5 | 82.7 |
+| GPT-5.6 Terra | 67.2 | 25.9 | 84.2 | 70.9 | 70.3 | 79.3 | 79.7 | 90.6 |
+| MiMo V2.6 Pro | 66.1 | 36.4 | 64.5 | 74.3 | 77.3 | 72.3 | 84.8 | 79.6 |
+| Kimi K3 | 65.0 | 36.0 | 53.1 | 72.5 | 75.2 | 78.7 | 79.8 | 90.7 |
+| MiniMax M3.1 Flash | 63.7 | 25.7 | 68.8 | 71.2 | 80.6 | 71.4 | 76.7 | 82.9 |
+| Grok 4.6 | 63.5 | 18.7 | 76.7 | 76.3 | 49.4 | 75.3 | 88.8 | 91.2 |
 {: .table .table-striped }
 
-Seven more open-weight models scored between 38.7 and 51.6; see the LiveBench site for the full list.
+Sixteen more models scored between 32.4 and 62.8; see the LiveBench site for the full list. Claude Fable 5.2 also has a max-effort run, which scored a little lower (84.2) than its xhigh run.
 
 <div class="callout tip">
-<strong>Takeaway:</strong> The top four are within 1.6 points of each other: Claude Fable 5.1 (85.7), GPT-6 Astra (85.6), Claude Opus 5.5 (85.1) and GPT-6.1 Sol (84.1). The long agentic suite separates models more than anything else. Gemini 3.8 Flash scores 82.2 on coding but 16.5 on long agentic work. GPT-6.1 Sol costs half as much per task as Opus 5.5 and a fifth as much as Fable 5.1 or Astra, for a slightly lower score.
+<strong>Takeaway:</strong> Gemini 4 Neon leads at 87.4, 2.5 points clear of Claude Fable 5.2 and GPT-6.2 Astra (both 84.9), and at about $0.30 a task it's the cheapest model in the top six. Fable 5.2 has the best long agentic score (82.9) but an ordinary coding score (79.2), lower than Fable 5.1's. GPT-6.2 Sol scores 80.3 for $0.20 a task.
 </div>
 
 ---
@@ -120,47 +121,112 @@ Seven more open-weight models scored between 38.7 and 51.6; see the LiveBench si
 ## Arena Code
 
 <div class="source-box">
-<strong>Source:</strong> <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena leaderboard dataset</a> (text arena, coding category, style control on; published October 28, 2026) · blind human votes between two anonymous models
+<strong>Source:</strong> <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena leaderboard dataset</a> (text arena, coding category, style control on; published November 22, 2026) · blind human votes between two anonymous models
 </div>
 
 People submit a coding prompt, get answers from two anonymous models and vote for the better one. The rating comes from those votes. Style control adjusts for things voters tend to reward regardless of quality, such as longer answers and heavy markdown; it's Arena's default view.
 
 | Rank | Model as listed | Score | 95% CI | Votes |
 |------|-----------------|-------|--------|-------|
-| 1 | Gemini 4 Carbon (High) | 1573 | 1555–1592 | 1,106 |
-| 2 | Claude Opus 4.7 (High) | 1551 | 1545–1557 | 18,587 |
-| 3 | Claude Opus 5.5 (High) | 1551 | 1538–1563 | 2,555 |
-| 4 | Claude Fable 5 (High) | 1550 | 1544–1557 | 11,629 |
-| 5 | Gemini 4 Argon (High) | 1550 | 1539–1562 | 2,813 |
-| 6 | Claude Opus 4.6 (High) | 1548 | 1542–1553 | 21,789 |
-| 7 | Claude Opus 4.6 | 1546 | 1541–1551 | 24,611 |
-| 8 | Claude Opus 4.7 | 1546 | 1540–1552 | 18,788 |
-| 9 | Muse Wonder (Max) | 1545 | 1531–1559 | 1,902 |
-| 10 | Muse Spark 1.2 (xHigh) | 1543 | 1531–1554 | 2,987 |
-| 11 | GPT-6 Astra (Max) | 1542 | 1532–1553 | 3,393 |
-| 12 | GPT-6.1 Sol (Max) | 1541 | 1527–1556 | 1,896 |
-| 13 | Kimi K3 (Max) | 1540 | 1533–1547 | 9,235 |
-| 14 | MiMo-V2.6-Pro | 1538 | 1521–1556 | 1,091 |
-| 15 | Claude Fable 5.1 (Max) | 1537 | 1526–1547 | 3,403 |
-| 16 | Claude Opus 5 (High) | 1534 | 1528–1540 | 18,778 |
-| 17 | Muse Spark 1.3 (Max) | 1534 | 1525–1543 | 5,707 |
-| 18 | Claude Opus 4.8 (High) | 1534 | 1528–1540 | 17,403 |
-| 19 | Muse Spark 1.1 | 1533 | 1527–1539 | 12,770 |
-| 20 | GPT-5.6 Sol (xHigh) | 1533 | 1526–1539 | 11,636 |
-| 21 | Claude Opus 4.5 (High, 32K, 20251101) | 1530 | 1523–1538 | 7,777 |
-| 22 | Gemini 3.8 Flash (High) | 1530 | 1523–1537 | 12,376 |
-| 23 | Claude Opus 4.8 | 1529 | 1524–1535 | 18,091 |
-| 24 | Claude Sonnet 5.5 (xHigh) | 1529 | 1516–1542 | 2,339 |
-| 25 | Muse Spark | 1529 | 1519–1539 | 3,941 |
-
-Gemini 4 Carbon is on Arena but isn't in Google's API price list yet.
+| 1 | Gemini 4 Carbon (High) | 1567 | 1548–1586 | 1,059 |
+| 2 | Gemini 4 Neon (High) | 1558 | 1541–1576 | 1,320 |
+| 3 | Gemini 4 Argon (High) | 1554 | 1545–1562 | 6,727 |
+| 4 | Claude Fable 5 (High) | 1551 | 1545–1558 | 11,602 |
+| 5 | Claude Opus 4.7 (High) | 1551 | 1545–1557 | 18,273 |
+| 6 | Muse Wonder (Max) | 1549 | 1539–1559 | 4,087 |
+| 7 | GPT-6 Astra (Max) | 1548 | 1539–1557 | 4,848 |
+| 8 | Claude Opus 4.6 (High) | 1547 | 1542–1553 | 21,651 |
+| 9 | Claude Opus 5.5 (High) | 1547 | 1537–1557 | 4,152 |
+| 10 | Claude Opus 4.6 | 1547 | 1542–1552 | 24,458 |
+| 11 | Claude Opus 4.7 | 1546 | 1540–1552 | 18,499 |
+| 12 | GPT-6.1 Sol (Max) | 1544 | 1533–1555 | 3,504 |
+| 13 | Muse Spark 1.2 (xHigh) | 1541 | 1531–1550 | 4,703 |
+| 14 | GPT-6.1 Terra (Max) | 1541 | 1526–1555 | 1,933 |
+| 15 | MiMo-V2.6-Pro | 1539 | 1521–1557 | 1,087 |
+| 16 | Kimi K3 (Max) | 1537 | 1531–1544 | 11,065 |
+| 17 | Kimi K3.1 Pro (Max) | 1535 | 1520–1550 | 1,645 |
+| 18 | Muse Spark 1.3 (Max) | 1535 | 1527–1542 | 7,796 |
+| 19 | Claude Fable 5.1 (Max) | 1534 | 1525–1544 | 4,418 |
+| 20 | Muse Spark 1.1 | 1533 | 1527–1540 | 12,447 |
+| 21 | Claude Opus 4.8 (High) | 1533 | 1528–1539 | 17,109 |
+| 22 | GPT-5.6 Sol (xHigh) | 1533 | 1526–1540 | 11,542 |
+| 23 | Claude Opus 5 (High) | 1532 | 1526–1538 | 18,683 |
+| 24 | Claude Opus 4.5 (High, 32K, 20251101) | 1530 | 1523–1538 | 7,750 |
+| 25 | Gemini 3.8 Flash (High) | 1530 | 1524–1536 | 19,012 |
 
 <div class="callout tip">
-<strong>Takeaway:</strong> The top 25 span 44 points, and most confidence intervals overlap with their neighbours. Claude Opus 4.6 and 4.7 still rate as highly as the newest models here, so Arena separates current models less clearly than LiveBench does. It covers more models than any other source on this page, though, which makes it useful for models nobody else has tested.
+<strong>Takeaway:</strong> Google's Gemini 4 models take the top three places. The top 25 span 37 points and most confidence intervals overlap with their neighbours, so the order within that group doesn't mean much. The newest models don't have many votes yet: Claude Fable 5.2 is on 1525 from 958 votes, give or take about 19. Arena still covers more models than any other source here, which makes it useful for models nobody else has tested.
 </div>
 
-<div class="callout">
-<strong>Why this was stuck at February 2026:</strong> the arena.ai site loads its leaderboard with JavaScript and sits behind a bot check, so the scraper used for earlier updates got an empty page. Arena publishes the same leaderboard as a dataset on Hugging Face, which is where these numbers now come from.
+---
+
+## Terminal-Bench 4.0 (Vals.ai)
+
+<div class="source-box">
+<strong>Source:</strong> <a href="https://www.vals.ai/benchmarks/terminal-bench-4">vals.ai/benchmarks/terminal-bench-4</a> (updated November 19, 2026) · 70 models · every model run through the same agent, mini-SWE-agent
+</div>
+
+Terminal-Bench gives an agent a real terminal and a job to finish, such as compiling a project, repairing a broken environment, or setting up and training a small model. A task only counts if the automated checks at the end pass. The official Terminal-Bench leaderboard mixes results from different agents, many of them submitted by vendors. Vals.ai runs every model with the same agent, so its results are fairer to compare. That's the version used here and in the comparison table.
+
+| Rank | Model | Tasks passed |
+|------|-------|--------------|
+| 1 | Claude Fable 5.2 | 65.2% |
+| 2 | Claude Opus 5.5 | 65.2% |
+| 3 | Claude Sonnet 5.5 | 64.1% |
+| 4 | Kimi K3.1 Pro | 63.6% |
+| 5 | GPT-6.2 Astra | 63.1% |
+| 6 | Gemini 4 Carbon | 63.1% |
+| 7 | Gemini 4 Neon | 61.6% |
+| 8 | GPT-6.2 Sol | 60.6% |
+| 9 | GPT-6 Astra | 59.6% |
+| 10 | Claude Fable 5.1 | 58.1% |
+| 11 | Muse Wonder Full | 58.1% |
+| 12 | Gemini 4 Argon | 57.6% |
+| 13 | GPT-6.1 Sol | 55.1% |
+| 14 | Gemini 4 Hydrogen | 54.0% |
+| 15 | Claude Opus 5 | 53.5% |
+| 16 | GPT-6.1 Terra | 49.5% |
+| 17 | Muse Wonder | 49.5% |
+| 18 | Qwen4 Max | 48.5% |
+| 19 | GPT-6 Sol | 44.4% |
+| 20 | Claude Fable 5 | 41.4% |
+
+<div class="callout tip">
+<strong>Takeaway:</strong> Claude Fable 5.2 and Opus 5.5 tie at the top, with Sonnet 5.5 a point behind. Kimi K3.1 Pro comes fourth (63.6%), much higher than it places on LiveBench or Arena. Some models that Arena's voters like struggle here: Gemini 3.8 Flash rates 1530 on Arena but passes only 19.7% of tasks.
+</div>
+
+---
+
+## Artificial Analysis Coding Agent Index
+
+<div class="source-box">
+<strong>Source:</strong> <a href="https://artificialanalysis.ai/agents/coding-agents">artificialanalysis.ai/agents/coding-agents</a> (version 2.1, checked November 28, 2026) · average of three benchmarks, three attempts each
+</div>
+
+This index tests **a model inside an agent**, usually the vendor's own (Claude Code, Codex, Antigravity CLI and so on), so it's the closest of these sources to how you'd actually use them. It averages FrontierCode-AA 2.0 (132 tasks), SWE-Atlas-QnA-AA (124 tasks) and Terminal-Bench 4.1 (66 tasks). Because the agent changes from row to row, a gap between two rows could be the agent as much as the model.
+
+| Agent + model | Index | FrontierCode | SWE-Atlas | Terminal-Bench 4.1 |
+|---------------|-------|--------------|-----------|--------------------|
+| Antigravity CLI + Gemini 4 Neon (xhigh) | 58.6 | 43.0 | 67.7 | 65.2 |
+| Claude Code + Claude Fable 5.2 (xhigh) | 58.5 | 49.2 | 62.1 | 64.1 |
+| Claude Code + Claude Opus 5.5 (max) | 58.2 | 44.0 | 65.9 | 64.6 |
+| Claude Code + Claude Sonnet 5.5 (max) | 56.3 | 39.1 | 64.2 | 65.7 |
+| Antigravity CLI + Gemini 4 Carbon (high) | 55.5 | 38.0 | 63.7 | 64.6 |
+| Codex + GPT-6 Astra (max) | 53.1 | 42.6 | 59.1 | 57.6 |
+| Claude Code + Claude Fable 5.1 (max) | 52.5 | 33.0 | 66.4 | 58.1 |
+| Codex + GPT-6.1 Sol (max) | 52.2 | 42.5 | 59.9 | 54.0 |
+| Codex + GPT-6.1 Terra (max) | 48.6 | 41.4 | 54.0 | 50.5 |
+| Kimi Code CLI + Kimi K3.1 Pro | 48.6 | 22.0 | 56.7 | 67.2 |
+| Antigravity CLI + Gemini 4 Argon (high) | 45.5 | 24.8 | 55.1 | 56.6 |
+| Muse Code + Muse Wonder (max) | 44.5 | 24.4 | 61.6 | 47.5 |
+| Grok Build + Grok 4.7 (xhigh) | 41.6 | 29.7 | 62.9 | 32.3 |
+| Claude Code + GLM-5.3 Flash (max) | 38.9 | 18.8 | 55.6 | 42.4 |
+| DeepSeek harness + DeepSeek V4.1 Flash 1017 (max) | 36.8 | 20.7 | 61.6 | 28.3 |
+| Claude Code + Qwen3.8 Max | 32.7 | 24.8 | 56.2 | 17.2 |
+| Claude Code + Claude Haiku 5.5 (max) | 29.6 | 23.1 | 33.9 | 31.8 |
+
+<div class="callout tip">
+<strong>Takeaway:</strong> The top three are within half a point: Gemini 4 Neon in Antigravity CLI (58.6), Fable 5.2 in Claude Code (58.5) and Opus 5.5 in Claude Code (58.2). Sonnet 5.5 is about two points behind at half the price of Opus 5.5.
 </div>
 
 ---
@@ -186,66 +252,9 @@ ProgramBench asks an agent to recreate a program from its compiled executable an
 | 9 | GPT-5.6 Sol (xhigh) | 1.0% | 15.5% | $6.08 |
 | 10 | GPT-5.5 (xhigh) | 0.5% | 13.5% | $8.85 |
 
-These are ProgramBench's own mini-SWE-agent runs; run cost is the average API cost per task. Claude Opus 5.5 resolved four times as many tasks as Opus 5, at a lower cost per task. Full-resolution rates are low by design, so don't compare them with SWE-bench Verified or read them as a day-to-day coding success rate.
+These are ProgramBench's own mini-SWE-agent runs; run cost is the average API cost per task. Claude Opus 5.5 resolved four times as many tasks as Opus 5, at a lower cost per task. Full-resolution rates are low by design, so don't read them as a day-to-day coding success rate.
 
----
-
-## SWE-bench Verified
-
-<div class="source-box">
-<strong>Source:</strong> <a href="https://www.swebench.com/">swebench.com</a> · tests whether models can fix real GitHub issues · <em>standardized harness: mini-SWE-agent, one attempt per issue</em>
-</div>
-
-| Model | Score | Run date | $/task | Copilot |
-|-------|-------|----------|--------|---------|
-| Claude Opus 4.5 (high) | 76.8% | Feb 2026 | $0.50 | - |
-| MiniMax M2.5 (high) | 75.8% | Feb 2026 | $0.07 | - |
-| Gemini 3 Flash (high) | 75.8% | Feb 2026 | $0.06 | - |
-| Claude Opus 4.6 | 75.6% | Feb 2026 | $0.50 | - |
-| GPT-5.2 (high) | 72.8% | Feb 2026 | $0.23 | - |
-| GPT-5.2-Codex | 72.8% | Feb 2026 | $0.23 | - |
-| GLM-5 (high) | 72.8% | Feb 2026 | $0.05 | - |
-| Gemini 3.5 Flash (medium) | 71.8% | Sep 2026 | - | - |
-| Claude Sonnet 4.5 (high) | 71.4% | Feb 2026 | $0.30 | - |
-| Kimi K2.5 (high) | 70.8% | Feb 2026 | - | - |
-| DeepSeek V3.2 (high) | 70.0% | Feb 2026 | - | - |
-| Gemini 3 Pro (high) | 69.6% | Feb 2026 | - | - |
-| Claude Haiku 4.5 (high) | 66.6% | Feb 2026 | $0.10 | ✓ |
-| GPT-5 mini | 56.2% | Feb 2026 | $0.03 | - |
-
-**$/task** uses the same 50K input + 10K output token estimate as the [comparison page](/ai-coding-guide/compare/), at current list prices; "-" means the model is retired or I couldn't confirm its current price. The February runs used mini-SWE-agent 2.0.0. The Gemini 3.5 Flash run used version 2.4.2, and Google now routes that model to Gemini 3.6 Flash. DeepSeek V3.2 and Gemini 3 Pro are retired.
-
-<div class="callout tip">
-<strong>Takeaway:</strong> None of the models released since February has a standardized Verified run, and that's why the SWE-bench column on the comparison page is mostly empty. Providers still quote Verified scores above 90% for their newest models, but those come from their own agents and settings, so they aren't comparable with these runs and aren't included here. Use this table to compare the older models in it, not to rank current releases.
-</div>
-
----
-
-## Aider Polyglot
-
-<div class="source-box">
-<strong>Source:</strong> <a href="https://aider.chat/docs/leaderboards/">aider.chat/docs/leaderboards</a> (last run: October 3, 2025) · Tests code editing across C++, Go, Java, JavaScript, Python, Rust
-</div>
-
-<div class="callout">
-<strong>Archive:</strong> Aider's leaderboard hasn't added a model since October 3, 2025, so none of the models released in 2026 has a score. It's no longer on the comparison page; the results are kept here for reference.
-</div>
-
-| Model as tested | % Correct |
-|---------------|-----------|
-| GPT-5 (high reasoning) | 88.0% |
-| o3-pro (high) | 84.9% |
-| Gemini 2.5 Pro 06-05 (32k think) | 83.1% |
-| Claude Sonnet 4.5 | 82.4% |
-| Claude Opus 4.1 | 82.1% |
-| o3 (high) | 81.3% |
-| Grok 4 (high) | 79.6% |
-| DeepSeek V3.2 Exp Reasoner | 74.2% |
-| Claude Haiku 4.5 | 73.5% |
-| GPT-4o | 72.9% |
-| o4-mini | 72.0% |
-| Claude Opus 4.5 | 70.7% |
-| DeepSeek V3.2 Exp Chat | 70.2% |
+ProgramBench's own leaderboard hasn't changed since October 22, so Claude Fable 5.2 isn't on it. Vals.ai ran ProgramBench separately on November 19 with the same agent: Fable 5.2 resolved 19.0% and Opus 5.5 18.5%, and no other model passed 7%. Vals' numbers differ from the official ones for some models (Muse Wonder Full, for one, resolved 0.5% in the Vals run), so I haven't mixed them into the table above. The full Vals results are at [vals.ai/benchmarks/programbench](https://www.vals.ai/benchmarks/programbench).
 
 ---
 
@@ -268,9 +277,12 @@ The best benchmark is running a model on your own work for a day.
 | **MBPP** | Basic Python problems | Also dated |
 | **CodeContests** | Competitive programming | Harder, less realistic |
 | **LiveCodeBench** | Fresh problems | [livecodebench.github.io](https://livecodebench.github.io/) - avoids training contamination |
-| **ProgramBench** | Rebuilding executable programs from docs/binaries | [programbench.com](https://programbench.com/) - 200 tasks, strict behavioral-test pass; not comparable to issue-fixing scores |
+| **SWE-bench Verified** | Fixing real GitHub issues in Python repos | [swebench.com](https://www.swebench.com/) - no standardized runs since February 2026, and vendors' own scores aren't comparable with each other |
+| **SWE-bench Pro** | Harder, multi-language issue fixing | [Scale AI leaderboard](https://labs.scale.com/leaderboard/swe_bench_pro_public) - hasn't added the latest models |
+| **Aider Polyglot** | Code editing in six languages | [aider.chat](https://aider.chat/docs/leaderboards/) - frozen since October 2025 |
+| **FrontierSWE** | Very long software tasks, up to 20 hours each | [frontierswe.com](https://frontierswe.com) - 34 tasks, covers the newest frontier models but few others |
 
-LiveBench 2.0's coding suite and SWE-bench both use real bug fixes; Aider's archived runs cover multi-language code editing up to October 2025. ProgramBench tests a different, much broader full-program reconstruction task.
+SWE-bench and Aider were on this page until November. They dropped off because nobody is running them on new models any more, which tends to happen to a benchmark once the top scores bunch together.
 
 ---
 
@@ -282,16 +294,16 @@ GitHub moved Copilot to **usage-based AI credit billing** on June 1, 2026. The o
 - Models are priced per token; Copilot rates can differ from provider API rates
 - The Copilot column in these tables now simply shows **✓** (available) or **-** (not available)
 
-Models listed in Copilot pricing as of November 2026:
+Models listed in Copilot as of late November 2026:
 
 | Provider | Models |
 |----------|--------|
-| OpenAI | GPT-6 Astra, GPT-6/6.1 Sol, GPT-6.1 Terra, GPT-6 Luna, GPT-5.6 Sol/Terra/Luna, GPT-5.4 nano, GPT-5.3-Codex |
-| Anthropic | Claude Fable 5/5.1, Opus 5/5.5, Opus 4.8, Sonnet 5/5.5, Sonnet 4/4.6, Haiku 5.5, Haiku 4.5 |
-| Google | Gemini 4 Argon, Gemini 3.8 Flash |
+| OpenAI | GPT-6/6.2 Astra, GPT-6/6.1/6.2 Sol, GPT-6.1 Terra, GPT-6 Luna, GPT-5.6 Sol/Terra/Luna, GPT-5.4 nano, GPT-5.3-Codex |
+| Anthropic | Claude Fable 5/5.1/5.2, Opus 5/5.5, Opus 4.8, Sonnet 5/5.5, Sonnet 4/4.6, Haiku 5.5, Haiku 4.5 |
+| Google | Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 3.8 Flash |
 | xAI / Moonshot / Microsoft | Grok 4.5/4.6/4.7, Kimi K3, MAI-Code-1.1-Flash |
 
-Since October, GitHub has added Claude Haiku 5.5, GPT-6.1 Terra and Gemini 4 Argon, and removed GPT-5.5, GPT-5.4, GPT-5.4 mini, GPT-5 mini and Gemini 3.7 Flash.
+Since the November update, GitHub has added Claude Fable 5.2, GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon, Gemini 4 Carbon and Gemini 4 Hydrogen. Fable 5.2 has to be turned on by an enterprise admin.
 
 Copilot's per-token rates can differ from provider API pricing and may have context tiers, cached-input rates, cache-write charges, or promotional prices. The API-based $/task column is not an estimate of Copilot's bill. Consult the linked rate card before quoting a Copilot cost. `1 AI credit = $0.01`.
 

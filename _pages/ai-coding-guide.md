@@ -133,7 +133,7 @@ body.light-theme .update-badge {
 }
 </style>
 
-<span class="update-badge">📅 Last updated: November 2026</span>
+<span class="update-badge">📅 Last updated: December 2026</span>
 
 No-nonsense reference for developers who just want to know which AI model to pick. Bookmark this and stop Googling.
 
@@ -143,19 +143,19 @@ No-nonsense reference for developers who just want to know which AI model to pic
 <div class="quick-pick-grid">
 <div class="pick-card">
 <div class="use-case">Features / bugs / tests</div>
-<div class="models">Claude Sonnet 5.5<br>GPT-6.1 Sol<br>GPT-6.1 Terra</div>
+<div class="models">Claude Sonnet 5.5<br>GPT-6.2 Sol<br>GPT-6.1 Terra</div>
 </div>
 <div class="pick-card">
 <div class="use-case">Agentic / CLI / scaffolding</div>
-<div class="models">Claude Sonnet 5.5<br>GPT-6.1 Sol<br>DeepSeek V4.1 Flash</div>
+<div class="models">Claude Sonnet 5.5<br>GPT-6.2 Sol<br>Kimi K3.1 Pro</div>
 </div>
 <div class="pick-card">
 <div class="use-case">Architecture / refactors</div>
-<div class="models">Claude Fable 5.1 / Opus 5.5<br>GPT-6 Astra<br>Gemini 4 Argon</div>
+<div class="models">Claude Fable 5.2 / Opus 5.5<br>GPT-6.2 Astra<br>Gemini 4 Neon</div>
 </div>
 <div class="pick-card">
 <div class="use-case">Code review</div>
-<div class="models">Claude Sonnet 5.5<br>GPT-6.1 Sol<br>Gemini 4 Argon</div>
+<div class="models">Claude Sonnet 5.5<br>GPT-6.2 Sol<br>Gemini 4 Neon</div>
 </div>
 <div class="pick-card">
 <div class="use-case">Documentation</div>
@@ -167,7 +167,7 @@ No-nonsense reference for developers who just want to know which AI model to pic
 </div>
 <div class="pick-card">
 <div class="use-case">Design / planning</div>
-<div class="models">Claude Fable 5.1 / Opus 5.5<br>GPT-6 Astra<br>GPT-6.1 Sol</div>
+<div class="models">Claude Fable 5.2 / Opus 5.5<br>GPT-6.2 Astra<br>GPT-6.2 Sol</div>
 </div>
 </div>
 </div>
@@ -193,7 +193,8 @@ When this page says "Sonnet", it means whatever the current Sonnet is. Same for 
 | **Sonnet 5 / 5.5** | Everyday coding | ⚡⚡ | $0.20/task |
 | **Opus 5** | Complex reasoning, design | ⚡ | $0.50/task |
 | **Opus 5.5** | Higher-end reasoning | ⚡ | $0.40/task |
-| **Fable 5 / 5.1** | Frontier reasoning | ⚡ | $1.00/task |
+| **Fable 5.2** | Frontier reasoning, cheaper than 5.1 | ⚡ | $0.80/task |
+| **Fable 5 / 5.1** | Previous Fable | ⚡ | $1.00/task |
 
 <div class="callout tip">
 <strong>Start with Sonnet 5.5.</strong> It lists at $0.20/task. Reach for Opus 5.5 for hard reasoning; Fable is the expensive top tier. Haiku 5.5 costs a tenth of Haiku 4.5 for prompts up to 100K tokens; above that the input and output rates rise fivefold. These estimates use 50K input + 10K output tokens and exclude caching.
@@ -205,9 +206,11 @@ When this page says "Sonnet", it means whatever the current Sonnet is. Same for 
 |-------|---------------|-------|------|
 | **GPT-6 Luna** | Lightweight, lowest-cost frontier choice | ⚡⚡⚡ | $0.01/task |
 | **GPT-6.1 Terra** | Mid-tier, half the price of Sol | ⚡⚡ | $0.10/task |
-| **GPT-6 / GPT-6.1 Sol** | General coding and reasoning | ⚡⚡ | $0.20/task |
+| **GPT-6.2 Sol** | General coding and reasoning | ⚡⚡ | $0.20/task |
+| **GPT-6 / GPT-6.1 Sol** | Previous Sol | ⚡⚡ | $0.20/task |
 | **GPT-5.6 Luna / Terra / Sol** | Budget to frontier variants | ⚡⚡ to ⚡ | $0.02–$0.40/task |
-| **GPT-6 Astra** | Highest-capability tier | ⚡ | $1.00/task |
+| **GPT-6.2 Astra** | Highest-capability tier | ⚡ | $0.80/task |
+| **GPT-6 Astra** | Previous Astra | ⚡ | $1.00/task |
 
 <div class="callout">
 <strong>Skip the "o-series" reasoning models (o1, o3, o4)</strong> for everyday coding. They think longer and cost more - o1 is particularly expensive at ~$1.35/task. Save them for:
@@ -222,7 +225,10 @@ When this page says "Sonnet", it means whatever the current Sonnet is. Same for 
 
 | Model | What it's for | Speed | Cost |
 |-------|---------------|----------|------|
-| **Gemini 4 Argon** | Higher-capability tasks | ⚡ | $0.20/task until Nov 30, 2026, then $0.40 |
+| **Gemini 4 Neon** | Newest Gemini 4; top LiveBench score | ⚡ | $0.30/task |
+| **Gemini 4 Carbon** | Highest Arena Code rating | ⚡ | $0.40/task |
+| **Gemini 4 Argon** | Earlier Gemini 4 | ⚡ | $0.40/task |
+| **Gemini 4 Hydrogen** | Lower-cost Gemini 4 | ⚡⚡ | $0.15/task |
 | **Gemini 3.8 Flash** | Current fast general-purpose model | ⚡⚡ | $0.075/task through Dec 31, 2026* |
 | **Gemini 3.6 Flash** | Previous generation | ⚡⚡ | $0.075/task through Dec 31, 2026* |
 | **Gemini 3.5 Flash-Lite** | Lower-cost, high-volume workloads | ⚡⚡⚡ | $0.04/task |
@@ -236,16 +242,16 @@ Want numbers?
 
 **The TLDR:**
 
-- **LiveBench moved to version 2.0 in October.** It now gives models long pieces of real work (extending apps over several rounds, fixing real bugs, building documents, using a browser). The top four are close: Claude Fable 5.1 (85.7), GPT-6 Astra (85.6), Claude Opus 5.5 (85.1) and GPT-6.1 Sol (84.1). These scores aren't comparable with the LiveBench numbers this page quoted before November.
-- **GPT-6.1 Sol is the value pick at the top:** 84.1 for about $0.20/task, against $0.40 for Opus 5.5 and $1.00 for Fable 5.1 or Astra. GPT-6.1 Terra scores 77.8 at $0.10.
-- **New this month:** Claude Haiku 5.5 (69.8 on LiveBench, about $0.01/task) and Gemini 4 Argon (79.3, $0.20/task until Nov 30, then $0.40).
-- **On ProgramBench, Claude Opus 5.5 resolved 18.5% of tasks**, about twice the next model. The task is rebuilding whole programs from a binary and its docs, so the numbers aren't comparable with issue-fixing benchmarks.
-- **Arena Code has current scores again** (October 28), after being stuck at February. Many of the top models are statistically tied there, and older Claude Opus versions still rate as highly as the newest models.
-- **SWE-bench Verified and Aider have no scores for 2026 models.** SWE-bench's standardized runs stopped in February apart from one in September, and Aider's leaderboard stopped in October 2025.
+- **Gemini 4 Neon tops LiveBench 2.0** (87.4), ahead of Claude Fable 5.2 and GPT-6.2 Astra (both 84.9). At about $0.30/task it's also cheaper than everything else in the top six.
+- **Terminal-Bench 4.0 is new on these pages.** Vals.ai runs it with the same agent for every model. Claude Fable 5.2 and Opus 5.5 tie at the top (65.2%), with Sonnet 5.5 at 64.1% for half the price of Opus.
+- **GPT-6.2 Sol is the value pick:** 80.3 on LiveBench and 60.6% on Terminal-Bench for about $0.20/task.
+- **New this month:** Claude Fable 5.2, GPT-6.2 Astra and Sol, Gemini 4 Neon, Carbon and Hydrogen, and Qwen4 Max. All but Qwen4 Max are in Copilot.
+- **Arena Code** (November 22) has the three Gemini 4 models at the top, though most of the top 25 are statistically tied.
+- **SWE-bench Verified and Aider are gone.** Neither had a score for any current model. The [Artificial Analysis Coding Agent Index](/ai-coding-guide/benchmarks/#artificial-analysis-coding-agent-index), which tests models inside their vendors' own agents, is on the benchmarks page instead.
 
 The [benchmark page](/ai-coding-guide/benchmarks/) has the per-suite scores, dates and methodology for each source.
 
-*Google's Gemini 3.6/3.8 Flash promotional API rates end Dec 31, 2026. Gemini 3.7 Flash has been withdrawn; Google routes its requests to 3.8 Flash. Gemini 2.5 Pro and 2.5 Flash are deprecated and will be routed to newer models from Dec 1, 2026.*
+*Google's Gemini 3.6/3.8 Flash promotional API rates end Dec 31, 2026. Gemini 3.7 Flash has been withdrawn; Google routes its requests to 3.8 Flash. Gemini 2.5 Pro and 2.5 Flash shut down on Dec 1, 2026, and Google routes their requests to newer models. GPT-6.2 Astra and Sol prices are for prompts up to 272K tokens.*
 
 Benchmarks are useful for gut-checking, but the real test is running a model on your own work.
 
@@ -304,7 +310,7 @@ Big windows help for: exploring unfamiliar codebases, analysing logs, multi-file
 - [Google Gemini models](https://ai.google.dev/gemini-api/docs/models/gemini)
 - [LiveBench](https://livebench.ai/)
 - [Arena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)
+- [Terminal-Bench 4.0 on Vals.ai](https://www.vals.ai/benchmarks/terminal-bench-4)
+- [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents)
 - [ProgramBench](https://programbench.com/)
-- [SWE-bench](https://www.swebench.com/)
-- [Aider Leaderboards](https://aider.chat/docs/leaderboards/) (archive)
 
